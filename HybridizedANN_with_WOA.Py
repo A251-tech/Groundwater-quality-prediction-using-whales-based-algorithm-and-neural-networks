@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Wed Jul 12 00:37:18 2023
-
-@author: KHUSHI CHAUHAN
-"""
 
 
 
